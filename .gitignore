@@ -1,0 +1,22 @@
+# Maven build output
+target/
+
+# VS Code
+.vscode/
+
+# Java
+*.class
+*.log
+
+# Local secrets
+.env
+.env.*
+application-local.properties
+
+# Exported student data
+students.csv
+students_import.csv
+
+# Operating system files
+.DS_Store
+Thumbs.db
